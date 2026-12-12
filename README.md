@@ -1,6 +1,6 @@
 <a href="https://github.com/AndyH0ng/AndyH0ng">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndyH0ng/AndyH0ng/main/dark_mode.svg?v=1797021346">
-    <img alt="Andy Hong's GitHub Profile README" src="https://raw.githubusercontent.com/AndyH0ng/AndyH0ng/main/light_mode.svg?v=1797021346">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndyH0ng/AndyH0ng/main/dark_mode.svg?v=1797103168">
+    <img alt="Andy Hong's GitHub Profile README" src="https://raw.githubusercontent.com/AndyH0ng/AndyH0ng/main/light_mode.svg?v=1797103168">
   </picture>
 </a>
